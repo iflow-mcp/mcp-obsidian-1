@@ -1,5 +1,5 @@
 {
-	"name": "@kazuph/mcp-obsidian",
+	"name": "@iflow-mcp/mcp-obsidian",
 	"version": "1.0.2",
 	"description": "Model Context Protocol server for Obsidian Vaults",
 	"author": "kazuph (https://x.com/kazuph)",
